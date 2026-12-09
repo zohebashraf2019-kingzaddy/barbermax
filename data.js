@@ -22,7 +22,7 @@ const BARBERS = [
     title: "Barber",
     specialties: ["Classic Cuts", "Tapers", "Razor Shaves"],
     bio: "Pat keeps it the Maxwell's way — no frills, no BS, just a clean, honest haircut and good conversation while you're in the chair. Come in with an idea or come in with nothing; you'll leave looking sharp.",
-    photo: "",
+    photo: "images/barbers/pat.jpg",
     instagram: "",
     booking: SHOP_BOOKING
   },
@@ -33,7 +33,7 @@ const BARBERS = [
     title: "Barber",
     specialties: ["Fades", "Beard Work", "Line-ups"],
     bio: "Steven takes his time on the details — the blend, the line, the finish. Book in for a fade or a full beard clean-up and expect a cut that still looks right two weeks later.",
-    photo: "",
+    photo: "images/barbers/steven.jpg",
     instagram: "",
     booking: SHOP_BOOKING
   },
@@ -44,7 +44,7 @@ const BARBERS = [
     title: "Barber",
     specialties: ["Scissor Work", "Textured Crops", "Tapers"],
     bio: "Jessee is at home with scissors and texture — crops, longer tops and everyday cuts with a little personality. Laid back in the chair, precise with the shears.",
-    photo: "",
+    photo: "images/barbers/jessee.jpg",
     instagram: "",
     booking: SHOP_BOOKING
   },
@@ -55,7 +55,7 @@ const BARBERS = [
     title: "Barber",
     specialties: ["Classic Cuts", "Slick Backs", "Hot Towel Shaves"],
     bio: "A name Reno regulars bring up when someone asks where to get a good cut. Jeromy does the classics properly — side parts, slick backs and hot towel straight razor shaves.",
-    photo: "",
+    photo: "images/barbers/jeromy.jpg",
     instagram: "",
     booking: SHOP_BOOKING
   },
@@ -66,7 +66,7 @@ const BARBERS = [
     title: "Barber",
     specialties: ["Fades", "Pompadours", "Beard Trims"],
     bio: "Dustin brings old school structure to modern shapes — tight fades underneath, volume up top, beard squared away. Sit back, he's got it.",
-    photo: "",
+    photo: "images/barbers/dustin.jpg",
     instagram: "",
     booking: SHOP_BOOKING
   },
@@ -77,7 +77,7 @@ const BARBERS = [
     title: "Barber",
     specialties: ["Custom Cuts", "Tapers", "Beard Trims"],
     bio: "Friendly, patient and makes sure you walk out with exactly what you came in for. Josh takes his time on every cut — that's why his clients keep coming back.",
-    photo: "",
+    photo: "images/barbers/josh.jpg",
     instagram: "",
     booking: SHOP_BOOKING
   }

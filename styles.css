@@ -180,8 +180,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .barber-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.25rem, 2.5vw, 2rem); }
 .barber { background: var(--ink-2); border: 1px solid var(--line); display: flex; flex-direction: column; transition: border-color .4s var(--ease), transform .5s var(--ease); }
 .barber:hover { border-color: var(--brass); transform: translateY(-4px); }
-.barber__frame { position: relative; aspect-ratio: 4 / 3.4; overflow: hidden; }
-.barber__img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+.barber__frame { position: relative; aspect-ratio: 4 / 4.6; overflow: hidden; }
+.barber__img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; transition: transform .8s var(--ease); }
 .barber:hover .barber__img { transform: scale(1.04); }
 .monogram { display: grid; place-items: center; background:
   radial-gradient(circle at 50% 45%, rgba(193,154,91,.16), transparent 60%),
@@ -203,7 +203,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .modal__close { position: absolute; top: .6rem; right: .9rem; z-index: 2; font: 300 2.2rem/1 var(--serif); color: var(--cream-2); }
 .profile { display: grid; grid-template-columns: 5fr 6fr; }
 .profile__media { min-height: 100%; }
-.profile__img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; }
+.profile__img { width: 100%; height: 100%; min-height: 420px; object-fit: cover; object-position: 50% 15%; }
 .profile__info { padding: clamp(1.8rem, 4vw, 3rem); }
 .profile__name { font: 400 clamp(2.2rem, 4vw, 3rem)/1.05 var(--serif); margin: 0 0 1rem; }
 .profile__tags { list-style: none; padding: 0; margin: 0 0 1.4rem; display: flex; flex-wrap: wrap; gap: .5rem; }
