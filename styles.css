@@ -88,7 +88,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   border-bottom: 1px solid transparent;
 }
 .nav.is-scrolled { background: rgba(14, 12, 10, .88); backdrop-filter: blur(14px); padding-block: .9rem; border-color: var(--line); }
-.nav__brand { display: flex; flex-direction: column; line-height: 1; margin-right: auto; }
+.nav__brand { cursor: pointer; display: flex; flex-direction: column; line-height: 1; margin-right: auto; }
 .nav__name { font: italic 500 1.75rem/1 var(--serif); }
 .nav__sub { font-size: .6rem; letter-spacing: .34em; text-transform: uppercase; color: var(--brass); margin-top: .35rem; }
 .nav__links { display: flex; gap: 2.2rem; }
@@ -313,6 +313,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* ---------- Footer ---------- */
 .footer { text-align: center; padding: 5rem var(--pad) 6rem; border-top: 1px solid var(--line); background: var(--ink-2); }
+.footer__top { display: inline-block; }
 .footer__logo { width: 170px; margin: 0 auto 1.6rem; opacity: .85; }
 .footer__line { font: italic 1.4rem var(--serif); margin: 0 0 1.6rem; }
 .footer__social { display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem; }

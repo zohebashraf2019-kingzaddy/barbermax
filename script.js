@@ -22,6 +22,14 @@
   toggle.addEventListener("click", () => setDrawer(!document.body.classList.contains("drawer-open")));
   $$("a", drawer).forEach(a => a.addEventListener("click", () => setDrawer(false)));
 
+  /* Logo / back-to-top: always scroll to the very top */
+  $$('a[href="#top"]').forEach(a => a.addEventListener("click", e => {
+    e.preventDefault();
+    setDrawer(false);
+    window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    history.replaceState(null, "", location.pathname + location.search);
+  }));
+
   /* ---------- Barbers ---------- */
   const grid = $("#barberGrid");
   const portrait = (b, cls) => b.photo
