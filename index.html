@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maxwell's Barbershop · Reno, NV · Est. 2011</title>
+  <meta name="description" content="Maxwell's Barbershop — Reno's old-school barbershop since 2011. Haircuts, tapers, beard trims and hot towel straight razor shaves at 595 E 2nd St. By appointment only, Tuesday–Saturday." />
+  <meta property="og:title" content="Maxwell's Barbershop · Reno, NV" />
+  <meta property="og:description" content="No frills. No BS. Just good barbering. Since 2011." />
+  <meta property="og:image" content="images/storefront.jpg" />
+  <meta name="theme-color" content="#0e0c0a" />
+  <link rel="icon" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <a href="#top" class="nav__brand" aria-label="Maxwell's Barbershop home">
+      <span class="nav__name">Maxwell's</span>
+      <span class="nav__sub">Barbershop · Reno</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#story">Story</a>
+      <a href="#barbers">Barbers</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn--brass nav__cta" href="https://maxwellsbarbershop.resurva.com/book" target="_blank" rel="noopener">Book</a>
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="drawer" aria-hidden="true">
+    <a href="#story">Story</a>
+    <a href="#barbers">Barbers</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#visit">Visit</a>
+    <a class="btn btn--brass" href="https://maxwellsbarbershop.resurva.com/book" target="_blank" rel="noopener">Book an Appointment</a>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__media" style="background-image:url('images/hero.jpg')"></div>
+    <div class="hero__veil"></div>
+    <div class="hero__inner">
+      <p class="eyebrow reveal">Est. 2011 · 595 E 2nd St · Reno, Nevada</p>
+      <h1 class="hero__title reveal">
+        <span>Maxwell's</span>
+        <em>Barbershop</em>
+      </h1>
+      <p class="hero__tag reveal">No frills. No BS.<br />Just good, old school barbering.</p>
+      <div class="hero__actions reveal">
+        <a class="btn btn--brass" href="https://maxwellsbarbershop.resurva.com/book" target="_blank" rel="noopener">Book an Appointment</a>
+        <a class="btn btn--ghost" href="#barbers">Meet the Barbers</a>
+      </div>
+    </div>
+    <div class="hero__meta">
+      <div><strong>15</strong><span>Years in Reno</span></div>
+      <div><strong>4.6<small>★</small></strong><span>368 Google reviews</span></div>
+      <div><strong>6</strong><span>Chairs, one crew</span></div>
+    </div>
+    <a href="#story" class="hero__scroll" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <div class="pole" aria-hidden="true"></div>
+
+  <!-- ============ STORY / 15 YEARS ============ -->
+  <section class="story section" id="story">
+    <div class="story__grid">
+      <div class="story__numeral reveal" aria-hidden="true">
+        <span class="numeral">XV</span>
+        <span class="numeral__cap">Years · 2011 — 2026</span>
+      </div>
+      <div class="story__copy reveal">
+        <p class="eyebrow">Maxwell's Barbershop 2026</p>
+        <h2 class="h2">Cheers to fifteen years, <em>Reno.</em></h2>
+        <p class="lead">August 30th, 2026 was 15 years in business for Maxwell's. What an incredible 15 years it's been! We're so grateful to our community for the opportunity it's given us to do what we love, in the town we love to do it in.</p>
+        <p>Shoutout to all the Maxwell's loyals, and sometimes-ers. We appreciate every single one of you! Cheers to 15 years, Reno! Here's to 15 more!</p>
+        <p class="signoff">Reno Forever.</p>
+        <ul class="laurels">
+          <li>Voted Northern Nevada's Best Barbershop — multiple years</li>
+          <li>Quality cuts &amp; conversation since 2011</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="panorama reveal">
+      <img src="images/interior-panorama.jpg" alt="Panoramic view inside Maxwell's Barbershop: barber poles, checkered floor, chairs and walls of framed art" loading="lazy" />
+      <figcaption>Inside the shop — checkered floors, barber poles, and fifteen years of stuff on the walls.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ SAME CHAIR (2013 vs 2026) ============ -->
+  <section class="then-now section section--tight">
+    <div class="then-now__head reveal">
+      <p class="eyebrow">Loyals since day one</p>
+      <h2 class="h2">Same chair. Same slick back. <em>Thirteen years apart.</em></h2>
+      <p class="muted">Drag to compare 2013 and 2026.</p>
+    </div>
+    <div class="compare reveal" data-compare>
+      <img src="images/gallery/slick-back-2026.jpg" alt="Client's classic slick back in 2026" class="compare__img" />
+      <div class="compare__top">
+        <img src="images/gallery/slick-back-2013.jpg" alt="The same client's slick back in 2013" class="compare__img" />
+      </div>
+      <span class="compare__tag compare__tag--l">2013</span>
+      <span class="compare__tag compare__tag--r">2026</span>
+      <input type="range" min="0" max="100" value="50" class="compare__range" aria-label="Compare 2013 and 2026" />
+      <div class="compare__handle" aria-hidden="true"><span>‹ ›</span></div>
+    </div>
+  </section>
+
+  <!-- ============ BARBERS ============ -->
+  <section class="barbers section" id="barbers">
+    <div class="section__head reveal">
+      <p class="eyebrow">The Crew</p>
+      <h2 class="h2">Pick your <em>barber.</em></h2>
+      <p class="muted">Every barber keeps their own book. Choose a chair, read up, and lock in your time.</p>
+    </div>
+
+    <figure class="crew reveal">
+      <img src="images/crew.jpg" alt="The Maxwell's Barbershop crew in front of the hand-painted shop window" loading="lazy" />
+    </figure>
+
+    <div class="barber-grid" id="barberGrid"><!-- rendered by script.js from BARBERS --></div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services section" id="services">
+    <div class="services__wrap">
+      <div class="services__intro reveal">
+        <p class="eyebrow">The Menu</p>
+        <h2 class="h2">Flat rates. <em>Fair prices.</em></h2>
+        <p class="muted">Expert haircuts, precise beard trims and close straight razor shaves. Cash only — there's an ATM on site.</p>
+        <img src="images/logo-cream.png" alt="Maxwell's Barbershop razor logo — Est. 2011, Reno NV" class="services__logo" loading="lazy" />
+      </div>
+      <ul class="menu reveal">
+        <li><span class="menu__name">Haircut</span><span class="menu__dots"></span><span class="menu__price">$35</span><small>Clippers, scissors, tapers, fades — finished right.</small></li>
+        <li><span class="menu__name">Beard Trim</span><span class="menu__dots"></span><span class="menu__price">$25</span><small>No haircut needed. Shaped, lined, cleaned up.</small></li>
+        <li><span class="menu__name">Haircut + Beard Trim</span><span class="menu__dots"></span><span class="menu__price">$45</span><small>The full clean-up, top to bottom.</small></li>
+        <li><span class="menu__name">Hot Towel Straight Razor Shave</span><span class="menu__dots"></span><span class="menu__price">$35</span><small>Hot towels, lather and a straight razor. The classic.</small></li>
+        <li><span class="menu__name">Haircut + Straight Shave</span><span class="menu__dots"></span><span class="menu__price">$70</span><small>The works.</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REEL ============ -->
+  <section class="reel section">
+    <div class="reel__grid">
+      <div class="reel__copy reveal">
+        <p class="eyebrow">From the shop floor</p>
+        <h2 class="h2">Mullet <em>Killers.</em></h2>
+        <p class="lead">Another mullet hits the floor. We love killing mullets just as much as we love making them — some come in to grow it out, most leave without it. Watch the crew do what they've been doing on 2nd Street for fifteen years.</p>
+        <a class="link-arrow" href="https://www.instagram.com/maxwells_barbershop" target="_blank" rel="noopener">More on Instagram @maxwells_barbershop</a>
+      </div>
+      <div class="reel__pair">
+        <div class="reel__frame reveal">
+          <video src="media/mullet-killers.mp4" poster="media/mullet-killers-poster.jpg" playsinline muted loop preload="metadata" aria-label="Mullet Killers — a Maxwell's barber cutting off a mullet"></video>
+          <button class="reel__sound" aria-label="Turn sound on">Sound off</button>
+        </div>
+        <div class="reel__frame reel__frame--offset reveal" style="--d:120ms">
+          <video src="media/another-mullet.mp4" poster="media/another-mullet-poster.jpg" playsinline muted loop preload="metadata" aria-label="Another mullet hits the floor at Maxwell's"></video>
+          <button class="reel__sound" aria-label="Turn sound on">Sound off</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery section" id="gallery">
+    <div class="section__head reveal">
+      <p class="eyebrow">The Work</p>
+      <h2 class="h2">Gallery</h2>
+    </div>
+    <div class="filters reveal" role="tablist" aria-label="Filter gallery">
+      <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter" data-filter="cuts" role="tab" aria-selected="false">Cuts &amp; Fades</button>
+      <button class="filter" data-filter="classic" role="tab" aria-selected="false">Classic Slick Backs</button>
+      <button class="filter" data-filter="shop" role="tab" aria-selected="false">The Shop</button>
+      <button class="filter" data-filter="crew" role="tab" aria-selected="false">The Crew</button>
+    </div>
+    <div class="masonry" id="galleryGrid"><!-- rendered by script.js from GALLERY --></div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews section" id="reviews">
+    <div class="section__head reveal">
+      <p class="eyebrow">Word Around Reno</p>
+      <h2 class="h2">What the loyals <em>say.</em></h2>
+      <div class="ratings">
+        <div class="rating"><strong>4.6</strong><span class="stars" aria-hidden="true">★★★★★</span><small>368 Google reviews</small></div>
+        <div class="rating"><strong>92%</strong><span class="stars" aria-hidden="true">♥</span><small>Recommend on Facebook</small></div>
+      </div>
+    </div>
+    <div class="review-track" id="reviewTrack"><!-- rendered by script.js from REVIEWS --></div>
+    <div class="reviews__more reveal">
+      <a class="btn btn--ghost" href="https://www.facebook.com/MaxwellsReno/reviews" target="_blank" rel="noopener">See More Reviews on Facebook</a>
+    </div>
+  </section>
+
+  <!-- ============ BOOKING ============ -->
+  <section class="booking section" id="book">
+    <div class="booking__card reveal">
+      <p class="eyebrow">By Appointment Only</p>
+      <h2 class="h2">Book online. <em>It's fast.</em></h2>
+      <p class="muted">There's no receptionist, so all booking happens online. No phone bookings.</p>
+      <ul class="rules">
+        <li><span>01</span><p>Appointments open up to <strong>7 days</strong> in advance. Same-day works if a slot is open.</p></li>
+        <li><span>02</span><p>Barber full? Join the <strong>wait list</strong> and get an email when a slot opens.</p></li>
+        <li><span>03</span><p>More than <strong>10 minutes late</strong> means rescheduling.</p></li>
+        <li><span>04</span><p>Cancel through your booking link or call the shop. Please — no call, no show.</p></li>
+        <li><span>05</span><p><strong>Cash only</strong> (ATM on site). No children under 10.</p></li>
+      </ul>
+      <a class="btn btn--brass btn--lg" href="https://maxwellsbarbershop.resurva.com/book" target="_blank" rel="noopener">Book an Appointment</a>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="visit section" id="visit">
+    <div class="visit__grid">
+      <figure class="visit__photo reveal">
+        <img src="images/storefront.jpg" alt="Maxwell's Barbershop storefront at the corner of E 2nd St and Park St, Reno" loading="lazy" />
+      </figure>
+      <div class="visit__info reveal">
+        <p class="eyebrow">Find Us</p>
+        <h2 class="h2">Corner of 2nd <em>&amp; Park.</em></h2>
+        <dl class="details">
+          <div><dt>Address</dt><dd><a href="https://maps.google.com/?q=595+E+2nd+St,+Reno,+NV+89502" target="_blank" rel="noopener">595 E 2nd St<br />Reno, NV 89502</a></dd></div>
+          <div><dt>Hours</dt><dd>Tuesday – Saturday<br />8:00 AM – 6:00 PM<br /><span class="muted">Closed Sunday &amp; Monday</span></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+17753222466">(775) 322-2466</a><br /><span class="muted">For cancellations — book online</span></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:maxwellsbarbershop@gmail.com">maxwellsbarbershop@gmail.com</a></dd></div>
+          <div><dt>Parking</dt><dd>Free lot + street parking</dd></div>
+          <div><dt>Payment</dt><dd>Cash only · ATM on site</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="map reveal">
+      <iframe title="Map to Maxwell's Barbershop" src="https://www.google.com/maps?q=595+E+2nd+St,+Reno,+NV+89502&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <img src="images/logo-cream.png" alt="" class="footer__logo" loading="lazy" />
+    <p class="footer__line">No frills. No BS. Just good barbering.</p>
+    <div class="footer__social">
+      <a href="https://www.instagram.com/maxwells_barbershop" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/MaxwellsReno/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://maxwellsbarbershop.resurva.com/book" target="_blank" rel="noopener">Book</a>
+    </div>
+    <p class="footer__fine">© <span id="year">2026</span> Maxwell's Barbershop · 595 E 2nd St, Reno, NV · Reno Forever</p>
+    <p class="footer__fine">Website by <a href="https://www.nexoradigital.live" target="_blank" rel="noopener">Nexora Digital</a></p>
+  </footer>
+
+  <a class="book-float" href="https://maxwellsbarbershop.resurva.com/book" target="_blank" rel="noopener">Book Now</a>
+
+  <!-- Barber profile modal -->
+  <div class="modal" id="barberModal" role="dialog" aria-modal="true" aria-labelledby="modalName" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" data-close aria-label="Close">×</button>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__btn lightbox__close" aria-label="Close">×</button>
+    <button class="lightbox__btn lightbox__prev" aria-label="Previous">‹</button>
+    <figure><img id="lightboxImg" alt="" /><figcaption id="lightboxCap"></figcaption></figure>
+    <button class="lightbox__btn lightbox__next" aria-label="Next">›</button>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
