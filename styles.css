@@ -89,6 +89,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .nav.is-scrolled { background: rgba(14, 12, 10, .88); backdrop-filter: blur(14px); padding-block: .9rem; border-color: var(--line); }
 .nav__brand { cursor: pointer; display: flex; flex-direction: column; line-height: 1; margin-right: auto; }
+.nav__logo { width: 112px; height: 112px; margin: -22px 0; transition: width .4s var(--ease), height .4s var(--ease), margin .4s var(--ease), transform .4s var(--ease); }
+.nav__brand:hover .nav__logo { transform: rotate(-4deg) scale(1.04); }
+.nav.is-scrolled .nav__logo { width: 78px; height: 78px; margin: -14px 0; }
 .nav__name { font: italic 500 1.75rem/1 var(--serif); }
 .nav__sub { font-size: .6rem; letter-spacing: .34em; text-transform: uppercase; color: var(--brass); margin-top: .35rem; }
 .nav__links { display: flex; gap: 2.2rem; }
@@ -340,6 +343,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (max-width: 1020px) {
   .nav__links, .nav__cta { display: none; }
   .nav__toggle { display: block; }
+  .nav__logo { width: 88px; height: 88px; margin: -16px 0; }
+  .nav.is-scrolled .nav__logo { width: 68px; height: 68px; margin: -12px 0; }
   .barber-grid { grid-template-columns: repeat(2, 1fr); }
   .masonry { grid-template-columns: repeat(3, 1fr); grid-auto-rows: 210px; }
   .story__grid, .services__wrap, .visit__grid { grid-template-columns: 1fr; }
